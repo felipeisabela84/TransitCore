@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../TRANSITCORE.BLLN/TRANSITCORE.BLL.csproj" Id="71d7b639-f448-40c2-94c2-c751af540184" />
+  <Project Path="../TRANSITCORE.DAL1/TRANSITCORE.DAL.csproj" Id="1e9540a8-60aa-427e-938d-684481439390" />
+  <Project Path="../TRANSITCORE.MODELS1/TRANSITCORE.MODELS.csproj" Id="1ab244a4-71d8-449b-a597-f76dd758de86" />
+  <Project Path="TRANSITCORE/TRANSITCORE.UI.csproj" Id="59001579-cfff-4ddd-8723-c6535ed75bef" />
+</Solution>
